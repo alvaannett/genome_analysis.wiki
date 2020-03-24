@@ -5,13 +5,14 @@ The their article, Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral
 
 The aim of this project is to recreate some of the analysis performed by Christel *et al.* (2018).   
 
+
 ## Methods 
-The analysis is divided into two parts. Firstly the genome will be assembled from long reads obtained by PacBio sequencing. Secondly transcriptomics and differential gene expression analysis will be performed to investigate the differences between *L. ferriphilum* grown in continuous culture and bioleaching culture.
+The analysis is divided into two parts. Firstly the genome will be assembled from long reads obtained by PacBio sequencing. Secondly transcriptomics and differential gene expression analysis will be performed on mRNA-seq data obtained using the Illumina TruSeq Stranded total RNA kit. For the second analysis two treatments are considered (continuous and bioleaching culture) as mentioned in the introduction  
 
 ### Analysis 1 (Genome Assembly) 
 
-### Analysis 2 (Transcriptomics and Differential Gene Expression) 
 
+### Analysis 2 (Transcriptomics and Differential Gene Expression) 
 
 
 ## Workflow  
