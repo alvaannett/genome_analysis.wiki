@@ -1,5 +1,4 @@
 ## Aim 
-
 *Leptospirillum ferriphilum* is an acidophilic and chemo-lithoautotrophic (meaning that they "make their own food" from chemicals found in minerals) bacteria. *L. ferriphilum* is one of the most prevalent iron oxidizers and it can survive solely on oxidizing Fe2+ to Fe3+. It is found in acidic and metal-rich environments such as mine drainage and acid rock and its special niche means it can be used in biomining where living organisms are used to extract metals from solid material. Biomining is considered more environmentally friendly than regular leaching and is thus of interest. Even though it is an important species much is still unknown about how *L. ferriphilum* is adapted to its environment. Interesting aspects include metal resistance, oxidative stress and maintaining a neutral pH within the cell in acidic environments. Understanding the physiological processes involved in such adaption is important in improving and increasing the efficiency of biomining (Johnson 2014, Christel *et al.* 2018). 
 
 The their article, Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species *Leptospirillum ferriphilum*, Christel *et al.* (2018) presents the first high quality, functionally annotated full reference genome for *L. ferriphilum*. In addition to this the genome was also analysed in combination with transcriptome and proteome data to map different biological processes and metabolic pathways. A differential gene expression and protein concentration analysis was also performed between *L. ferriphilum* grown in continuous culture and bioleaching culture. 
@@ -7,6 +6,11 @@ The their article, Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral
 The aim of this project is to recreate some of the analysis performed by Christel *et al.* (2018).   
 
 ## Methods 
+The analysis is divided into two parts. Firstly the genome will be assembled from long reads obtained by PacBio sequencing. Secondly transcriptomics and differential gene expression analysis will be performed to investigate the differences between *L. ferriphilum* grown in continuous culture and bioleaching culture.
+
+### Analysis 1 (Genome Assembly) 
+
+### Analysis 2 (Transcriptomics and Differential Gene Expression) 
 
 
 
