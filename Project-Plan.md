@@ -10,10 +10,19 @@ The analysis is divided into two parts. Firstly the genome will be assembled fro
 
 ### Analysis 1 (Genome Assembly) 
 **Data:** WGS 
-
+- Quality control of raw reads (??) 
+- Genome assembly using **Canu** (designed for *de-novo* long read WGS) 
+- Assembly quality assessment using **QUAST** (works without reference genome which we do not have) 
+- Structural and functional annotation using **Prokka** and/or **Maker2** (works for prokaryotic genomes)  
+- Synteny comparison with a closely related genome
 
 ### Analysis 2 (Transcriptomics and Differential Gene Expression) 
-**Data:** RNA-seq 
+**Data:** RNA-Seq 
+- Quality control of raw reads
+- Trimming 
+- Quality control after trimming 
+- Mapping and counting RNA-seq reads
+- Differential gene expression
 
 ## Workflow  
 
