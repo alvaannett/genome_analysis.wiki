@@ -6,21 +6,21 @@ The their article, Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral
 The aim of this project is to recreate some of the analysis performed by Christel *et al.* (2018).   
 
 ## Methods 
-The analysis is divided into two parts. Firstly the genome will be assembled from long reads obtained by whole genome sequencing using PacBio sequencing. Secondly transcriptomics and differential gene expression analysis will be performed on mRNA-seq data obtained using the Illumina TruSeq Stranded total RNA kit. For the second analysis two treatments are considered (continuous and bioleaching culture) as mentioned in the introduction  
+The analysis is divided in two parts. Firstly the genome will be assembled from long reads obtained by whole genome sequencing using PacBio. Secondly transcriptomics and differential gene expression analysis will be performed on mRNA-seq data obtained by the Illumina TruSeq Stranded total RNA kit. For the second analysis two treatments are considered (continuous and bioleaching culture) as mentioned in the introduction  
 
 ### Analysis 1 (Genome Assembly) 
 **Data:** WGS 
-- Quality control of raw reads (??) 
+- Quality control of raw reads using **FastQC** (??) 
 - Genome assembly using **Canu** (designed for *de-novo* long read WGS) 
 - Assembly quality assessment using **QUAST** (works without reference genome which we do not have) 
 - Structural and functional annotation using **Prokka** and/or **Maker2** (works for prokaryotic genomes)  
-- Synteny comparison with a closely related genome
+- Synteny comparison with a closely related genome (**blastn** to find closely related genome, different ways to perform synteny...)   
 
 ### Analysis 2 (Transcriptomics and Differential Gene Expression) 
 **Data:** RNA-Seq 
-- Quality control of raw reads
-- Trimming 
-- Quality control after trimming 
+- Quality control of raw reads using **FastQC** (??)
+- Trimming using **Trimmomatic**
+- Quality control after trimming using **FastQC** (??)
 - Mapping and counting RNA-seq reads
 - Differential gene expression
 
