@@ -27,11 +27,21 @@ The analysis is divided in two parts. Firstly the genome will be assembled from 
 ## Workflow  
 
 ## Timeplan
-|hej	|   	|   	|
-|---	|---	|---	|
-|hej 	|   	|   	|
-|   	|   	|   	|
 
+  
+ GeneratePut tabs between columnsCompact modeLine breaks as <br>
+Result (click "Generate" to refresh) Copy to clipboard
+|Week 	|Task 	|
+|------	|------	|
+|13   	|Research topic, understand article and work on project plan.      	|
+|14   	|      	|
+|15   	|      	|
+|16   	|      	|
+|17   	|      	|
+|18   	|      	|
+|19   	|      	|
+|20   	|      	|
+|21   	|      	|
 ## References
 Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology, doi 10.1128/AEM.02091-17.
 
