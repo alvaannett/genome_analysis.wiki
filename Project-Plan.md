@@ -27,7 +27,7 @@ The analysis is divided in two parts. Firstly the genome will be assembled from 
 ## Workflow  
 
 ## Timeplan
-|   	|   	|   	|
+|hej	|   	|   	|
 |---	|---	|---	|
 |   	|   	|   	|
 |   	|   	|   	|
