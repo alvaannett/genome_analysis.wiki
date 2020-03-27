@@ -6,7 +6,7 @@ The their article, Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral
 The aim of this project is to recreate some of the analysis performed by Christel *et al.* (2018).   
 
 ## Methods 
-The analysis is divided in two parts. Firstly the genome will be assembled from long reads obtained by whole genome sequencing using PacBio. Secondly transcriptomics and differential gene expression analysis will be performed on mRNA-seq data obtained by the Illumina TruSeq Stranded total RNA kit. For the second analysis two treatments are considered (continuous and bioleaching culture) as mentioned in the introduction  
+The analysis is divided in two parts. Firstly the genome will be assembled from long reads obtained by whole genome sequencing using PacBio. Secondly transcriptomics and differential gene expression analysis will be performed on mRNA-seq data obtained by the Illumina TruSeq Stranded total RNA kit. For the second analysis two treatments are considered (continuous and bioleaching culture) as mentioned in the introduction. For details on software see the software section in the wiki. 
 
 ### Analysis 1 (Genome Assembly) 
 **Data:** WGS 
@@ -33,9 +33,21 @@ The analysis is divided in two parts. Firstly the genome will be assembled from 
 ## Workflow  
 
 ## Timeplan
-
+An overview of the timeplan week to week is presented below. The numbers in parenthesis corresponds to the numbers in the methods part of the project plan. 
+| Week 	| Tasks Started                                                    	| Tasks Completed (at the latest) 	|
+|------	|------------------------------------------------------------------	|---------------------------------	|
+| 13   	| Research topic, understand article and work on project plan      	|                                 	|
+| 14   	| Genome assembly (1.1)                                          	| Research plan                   	|
+| 15   	| Assembly quality (1.2-1.3), Genome annotation (1.4-1.5)          	|                                 	|
+| 16   	| RNA-seq preprocessing (2.1-2.3)                                  	| Genome assembly and annotation  	|
+| 17   	| RNA mapping (2.4)                                                	|                                 	|
+| 18   	| Counting RNA-seq reads (2.5), Differential Gene Expression (2.6) 	| RNA mapping                     	|
+| 19   	| Synteny (1.6), extra analyses if time                            	|                                 	|
+| 20   	|                                                                  	|                                 	|
+| 21   	|                                                                  	| End of project                  	|
 
 ## References
+
 Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology, doi 10.1128/AEM.02091-17.
 
 Johnson DB. 2014. Biomining—biotechnologies for extracting and recovering metals from ores and waste materials. Current Opinion in Biotechnology 30: 24–31.
