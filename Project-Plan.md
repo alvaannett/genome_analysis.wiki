@@ -10,19 +10,25 @@ The analysis is divided in two parts. Firstly the genome will be assembled from 
 
 ### Analysis 1 (Genome Assembly) 
 **Data:** WGS 
-- Quality control of raw reads using **FastQC**  
-- Genome assembly using **Canu** (designed for *de-novo* long read WGS) 
-- Assembly quality assessment using **QUAST** (works without reference genome which we do not have) 
-- Structural and functional annotation using **Prokka** and/or **Maker2** (works for prokaryotic genomes)  
-- Synteny comparison with a closely related genome (**blastn** to find closely related genome, different ways to perform synteny...)   
+| Analysis 	| Task                                             	| Software     	| Expected Running Time 	|
+|----------	|--------------------------------------------------	|--------------	|-----------------------	|
+| 1.1      	| Quality control of raw reads + Genome assembly   	| Canu         	| ~ 11,5 h (2 cores)    	|
+| 1.2      	| Assembly quality assessment                      	| QUAST        	| < 15 min (1 core)     	|
+| 1.3      	| Assembly quality assessment                      	| MUMmerplot   	| < 5 min (1 core)      	|
+| 1.4      	| Structural and functional annotation             	| Prokka       	| < 5 min (2 cores)     	|
+| 1.5      	| Structural and functional annotation             	| eggNOGmapper 	| ~ 1 h (HMM algorithm) 	|
+| 1.6      	| Synteny comparison with a closely related genome 	| blastn       	|                       	|  
 
 ### Analysis 2 (Transcriptomics and Differential Gene Expression) 
 **Data:** RNA-Seq 
-- Quality control of raw reads using **FastQC** 
-- Trimming using **Trimmomatic**
-- Quality control after trimming using **FastQC** 
-- Mapping and counting RNA-seq reads
-- Differential gene expression analysis 
+| Analysis 	| Task                           	| Software           	| Expected Running time       	|
+|----------	|--------------------------------	|--------------------	|-----------------------------	|
+| 2.1      	| Quality control of raw reads   	| FastQC             	|                             	|
+| 2.2      	| Trimming                       	| Trimmomatic        	| ~ 15 min per file (2 cores) 	|
+| 2.3      	| Quality control after trimming 	| FastQC             	|                             	|
+| 2.4      	| Mapping transcriptome          	| BWA                	| ~ 5 h (2 cores)             	|
+| 2.5      	| Counting RNA-seq reads         	| Htseq              	| ~ 8 h                       	|
+| 2.6      	| Differential Gene Expression   	| Deseq2 (R library) 	|                             	|
 
 ## Workflow  
 
