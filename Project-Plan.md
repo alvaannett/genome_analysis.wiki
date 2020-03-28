@@ -44,7 +44,7 @@ An overview of the timeplan week to week is presented below. The numbers in pare
 | 18   	| Counting RNA-seq reads (2.5), Differential Gene Expression (2.6) 	| RNA mapping                     	|
 | 19   	| Synteny (1.6), extra analyses if time                            	|                                 	|
 | 20   	|                                                                  	|                                 	|
-| 21   	|                                                                  	| End of project                  	|
+| 21   	|                                                                  	| Everything                  	        |
 
 ## References
 
