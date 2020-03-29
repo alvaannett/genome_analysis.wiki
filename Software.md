@@ -1,13 +1,13 @@
-This page briefly describes the software that will be used during the project and why it has been chosen. 
+This page briefly describes the software that will be used during the project and why it has been chosen. Links to software manuals and other resources are included below each section. 
 
 # Analysis 1 
 
-### Canu - Genome Assembly 
+### Genome Assembly - Canu  
 Canu is an assembler specifically developed for long reads from PacBio or Oxford Nanopore. It accepts compressed FASTQ and FASTA files which suits our purposes and outputs FASTA files. Canu performs correction, trimming and assembly in one pipeline to produce high quality contings. In the correction phase the accuracy of bases are improved, in the trimming phase reads are trimmed by removing low quality sequences and in the assembly phase reads will be organized into consensus contings. In this project we want to assemble a prokaryotic genome from PacBio data and Canu is thus a good choice. 
 
 * https://canu.readthedocs.io/en/latest/
 
-### QUAST, MUMmerplot - Assembly Quality Assessment
+### Assembly Quality Assessment - QUAST, MUMmerplot
 
 It is important to assess the quality of the produced *de novo* assembly since assembler software will always produce an output if the input data is in the right format. To assess the quality of an *de novo* assemblies there are different options. 
 
@@ -20,7 +20,7 @@ Another way to evaluate the quality of an assembly is to compare it to a genome 
 * http://mummer.sourceforge.net/manual/#1vs1nucmer 
 * http://mummer.sourceforge.net/manual/AlignmentTypes.pdf
 
-### Prokka, eggNOGmapper - Annotation 
+###  Annotation - Prokka, eggNOGmapper 
 
 When a genome has been assembled in a satisfactory way the next step is usually to annotation. In our case we have a prokaryotic genome. Annotation of protein coding sequences traditionally work by identifying gene candidates and then querying a database for matches (usually amino acid sequence level). 
 
@@ -35,10 +35,21 @@ EggNOGGmapper is another tool for genome annotation found online. It searches th
 
 # Analysis 2 
 
-### FastQC	
+### Quality Controll - FastQC	
 
-### Trimmomatic	
+### Reads Preprocessing - Trimmomatic	
+Trimmomatic is a software used to trim and crop raw reads from Illumina. Trimmomatic will amongst other things remove illumina adapters, preform trimming based on quality and crop the reads at a specified length. Trimmomatic accepts raw reads as compressed FASTQ files and will return compressed FASTQ files with the clean reads. 
 
-### BWA 
-### Htseq 
-### Deseq2
+* http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
+
+### Mapping - BWA 
+BWA is used to map RNA seq data to a reference genome. In our case we will use the assembled genome from analysis 1 as the reference. BWA uses FM-index/suffix tree structure for fast querying of the reference genome. BWA is one of the most used RNA seq mappers. It accepts FASTQ files as input and will output a SAM (sequence alignment map) file. The next step of the analysis requires sorted BAM files instead of SAM. SAMtools will be used to produce a sorted BAM file from the SAM file. 
+
+* http://bio-bwa.sourceforge.net/bwa.shtml
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2705234/
+
+### Counting - Htseq 
+
+
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4287950/
+### Differential Gene Expression - Deseq2
