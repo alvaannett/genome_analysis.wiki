@@ -48,7 +48,7 @@ BWA is used to map RNA seq data to a reference genome. In our case we will use t
 * http://bio-bwa.sourceforge.net/bwa.shtml
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2705234/
 
-### Counting - Htseq 
+### Counting Reads - Htseq 
 Htseq is a pythoon framwork which can be used to produce count data. Htseq accepts a BAM file with aligned reads and a gene model (.gff) and counts how many reads overlap each protein coding sequence. It's specifically designed for downstream differential expression analysis by only counting reads that unambiguously map to one gene. This prevents genes with high sequence similarity getting dragged along when another gene is differential expressed. It also has options to count fragments instead of reads to avoid paired end reads being counted twice (we have paired end data). The Htseq-counts script outputs a table with counts for each genomic feature specified in the GFF file. 
 
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4287950/
