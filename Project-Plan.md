@@ -31,6 +31,8 @@ The analysis is divided in two parts. Firstly the genome will be assembled from 
 | 2.6      	| Differential Gene Expression   	| Deseq2 (R library) 	|                             	|
 
 ## Workflow  
+![WGS_workflow](https://user-images.githubusercontent.com/46521652/77844600-2c4e6100-71a8-11ea-929b-5b4218347124.jpg)  
+***Figure 1.*** *Workflow for analysis 1 where the genome of L. ferriphilum is assembled and annotated. Synteny analysis will also be preformed on the annotated genome.*  
 
 ## Timeplan
 An overview of the timeplan week to week is presented below. The numbers in parenthesis corresponds to the numbers in the methods part of the project plan. 
