@@ -6,7 +6,7 @@ The their article, Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral
 The aim of this project is to recreate some of the analysis performed by Christel *et al.* (2018).   
 
 ## Methods 
-The analysis is divided in two parts. Firstly the genome will be assembled from long reads obtained by whole genome sequencing using PacBio. Secondly transcriptomics and differential gene expression analysis will be performed on mRNA-seq data obtained by the Illumina TruSeq Stranded total RNA kit. For the second analysis two treatments are considered (continuous and bioleaching culture) as mentioned in the introduction. For details on software see the software section in the wiki. 
+The analysis is divided in two parts. Firstly the genome will be assembled from long reads obtained by whole genome sequencing using PacBio. Secondly transcriptomics and differential gene expression analysis will be performed on RNA-seq data obtained by the Illumina TruSeq Stranded total RNA kit (paired reads). For the second analysis two treatments are considered (continuous and bioleaching culture) as mentioned in the introduction. For details on software see the software section in the wiki. 
 
 ### Analysis 1 (Genome Assembly) 
 **Data:** WGS 
@@ -51,7 +51,6 @@ An overview of the timeplan week to week is presented below. The numbers in pare
 | 21   	|                                                                  	| Everything                  	        |
 
 ## References
-
 Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology, doi 10.1128/AEM.02091-17.
 
 Johnson DB. 2014. Biomining—biotechnologies for extracting and recovering metals from ores and waste materials. Current Opinion in Biotechnology 30: 24–31.
