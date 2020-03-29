@@ -31,8 +31,10 @@ The analysis is divided in two parts. Firstly the genome will be assembled from 
 | 2.6      	| Differential Gene Expression   	| Deseq2 (R library) 	|                             	|
 
 ## Workflow  
-![Untitled Diagram](https://user-images.githubusercontent.com/46521652/77848963-85c68800-71c8-11ea-9e4a-ed310f7aa437.png)  
-***Figure 1.*** *Workflow for analysis 1 and 2. The genome of L. ferriphilum will be assembled and annotated. RNA-seq data will be mapped and a differential gene expression analysis will be performed.*  
+
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/46521652/77849042-0ab1a180-71c9-11ea-96f5-18676644dd93.png)
+
+***Figure 1.*** *Workflow for analysis 1 and 2. The genome of L. ferriphilum will be assembled and annotated and synteny will be investigated. RNA-seq data will be mapped and a differential gene expression analysis will be performed using the reference genome from analysis 1.*  
 
 ## Timeplan
 An overview of the timeplan week to week is presented below. The numbers in parenthesis corresponds to the numbers in the methods part of the project plan. 
