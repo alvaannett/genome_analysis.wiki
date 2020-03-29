@@ -43,13 +43,20 @@ Trimmomatic is a software used to trim and crop raw reads from Illumina. Trimmom
 * http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
 
 ### Mapping - BWA 
-BWA is used to map RNA seq data to a reference genome. In our case we will use the assembled genome from analysis 1 as the reference. BWA uses FM-index/suffix tree structure for fast querying of the reference genome. BWA is one of the most used RNA seq mappers. It accepts FASTQ files as input and will output a SAM (sequence alignment map) file. The next step of the analysis requires sorted BAM files instead of SAM. SAMtools will be used to produce a sorted BAM file from the SAM file. 
+BWA is used to map RNA seq data to a reference genome. In our case we will use the assembled genome from analysis 1 as the reference. BWA uses FM-index/suffix tree structure for fast querying of the reference genome. BWA is one of the most used RNA seq mappers. It accepts FASTQ files as input and will output a SAM (sequence alignment map) file. To minimize memory use the SAM file will be converted to BAM using SAMtools. 
 
 * http://bio-bwa.sourceforge.net/bwa.shtml
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2705234/
 
 ### Counting - Htseq 
-
+Htseq is a pythoon framwork which can be used to produce count data. Htseq accepts a BAM file with aligned reads and a gene model (.gff) and counts how many reads overlap each protein coding sequence. It's specifically designed for downstream differential expression analysis by only counting reads that unambiguously map to one gene. This prevents genes with high sequence similarity getting dragged along when another gene is differential expressed. It also has options to count fragments instead of reads to avoid paired end reads being counted twice (we have paired end data). The Htseq-counts script outputs a table with counts for each genomic feature specified in the GFF file. 
 
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4287950/
+* https://htseq.readthedocs.io/en/release_0.11.1/count.html
+
 ### Differential Gene Expression - Deseq2
+Deseq2 is a R package for differential gene expression analysis. 
+
+* https://bioconductor.org/packages/release/bioc/manuals/DESeq2/man/DESeq2.pdf
+* https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf
+
