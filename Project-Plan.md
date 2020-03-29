@@ -6,7 +6,7 @@ The their article, Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral
 The aim of this project is to recreate some of the analysis performed by Christel *et al.* (2018).   
 
 ## Methods 
-The analysis is divided in two parts. Firstly the genome will be assembled from long reads obtained by whole genome sequencing using PacBio. Secondly transcriptomics and differential gene expression analysis will be performed on RNA-seq data obtained by the Illumina TruSeq Stranded total RNA kit (paired reads). For the second analysis two treatments are considered (continuous and bioleaching culture) as mentioned in the introduction. For details on software see the software section in the wiki. 
+The analysis is divided in two parts. Firstly the genome will be assembled from long reads obtained by whole genome sequencing using PacBio. The genome will then be annotated and used to investigate synteny. Secondly transcriptomics and differential gene expression analysis will be performed on RNA-seq data obtained by the Illumina TruSeq Stranded total RNA kit (paired reads). For the second analysis two treatments are considered (continuous and bioleaching culture) as mentioned in the introduction. For details on software see the software section in the wiki. 
 
 ### Analysis 1 (Genome Assembly) 
 **Data:** WGS 
@@ -49,6 +49,17 @@ An overview of the timeplan week to week is presented below. The numbers in pare
 | 19   	| Synteny (1.6), extra analyses if time                            	|                                 	|
 | 20   	|                                                                  	|                                 	|
 | 21   	|                                                                  	| Everything                  	        |
+
+## Data Management Plan 
+The original data used in this project consists of whole genome sequencing by long reads obtained using PacBio and RNA-seq data obtained using Illumina. The original data is stored as FASTQ files. Large files such as the FASTQ files and BAM files will be kept in project folder on UPPMAX where the computationally heavy analyses will be run. Smaller files, code, output and results will be kept in the folder "genome_analysis" on my local machine and GitHub. GitHub will be used as version control and to collect everything related to the project in one place. I will use up to date and correct file formats to store my data. Through each step of the analysis the aim is to, if possible, output a file which can be used as input in the next step without to much modification. To achieve this it will be important to read documentation and specifications carefully to not waste time. Files will be named in a reasonable way so that it's easy to understand what they contain. Filenames of files related to analysis 1 will start with "WGS" and files related to analysis 2 will start with "RNA". The code and data will be separated in different folders and the files to analysis 1 and 2 will be separated in different folders. The overall structure of the directory can be seen in figure 2. During the project this structure might have to be updated and extended to include additional sub folders. 
+
+![file_hier](https://user-images.githubusercontent.com/46521652/77857471-ec19cd80-71fd-11ea-97a2-827838d79699.png) 
+ 
+***Figure 2.*** The over all folder structure of the GitHub repository.  
+
+
+
+          
 
 ## References
 Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology, doi 10.1128/AEM.02091-17.
