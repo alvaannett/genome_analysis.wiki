@@ -36,6 +36,7 @@ EggNOGGmapper is another tool for genome annotation found online. It searches th
 # Analysis 2 
 
 ### Quality Controll - FastQC	
+FastQC can be used to check the quality of both raw reads and trimmed reads. 
 
 ### Reads Preprocessing - Trimmomatic	
 Trimmomatic is a software used to trim and crop raw reads from Illumina. Trimmomatic will amongst other things remove illumina adapters, preform trimming based on quality and crop the reads at a specified length. Trimmomatic accepts raw reads as compressed FASTQ files and will return compressed FASTQ files with the clean reads. 
