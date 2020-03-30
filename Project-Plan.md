@@ -55,11 +55,7 @@ The original data used in this project consists of whole genome sequencing by lo
 
 ![file_hier](https://user-images.githubusercontent.com/46521652/77857471-ec19cd80-71fd-11ea-97a2-827838d79699.png) 
  
-***Figure 2.*** The over all folder structure of the GitHub repository.  
-
-
-
-          
+***Figure 2.*** *The over all folder structure of the GitHub repository.*  
 
 ## References
 Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology, doi 10.1128/AEM.02091-17.
