@@ -12,5 +12,7 @@
 * I have tried running things on UPPMAX both in interactive mode and by submitting a job to the queue!
 ***
 ### 2020-03-31 
-* The first genome assembly is done. I will spend some time today understanding the output from both Canu and FastQC which I ran yesterday for two of the samples.  
+* The first genome assembly is done. I will spend some time today understanding the output from both Canu and FastQC which I ran yesterday for two of the samples. I will also check the quality of the assembly with QUAST and MUMmer. 
+
+* QUAST was run on the assembly using the provided reference genome. The code for this analysis can be found in *code/WGS/02_quality_quast.sh*. 
 ***
