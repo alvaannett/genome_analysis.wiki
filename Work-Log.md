@@ -13,3 +13,4 @@
 ***
 ### 2020-03-31 
 * The first genome assembly is done. I will spend some time today understanding the output from both Canu and FastQC which I ran yesterday for two of the samples.  
+***
