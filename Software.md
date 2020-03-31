@@ -16,7 +16,7 @@ QUAST is a software which computes a number of metrics (N50, largest contig, num
 * http://quast.sourceforge.net/docs/manual.html
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3624806/
 
-Another way to evaluate the quality of an assembly is to compare it to a genome of a closely related species. MUMmer is a software which can be used to align large sequences such as genomes. The alignment can then be visualized to inspect if the assembly seems reasonable. We have access to the reference genome assembled in the article which means that we can use MUMmer and MUMmerplot. 
+Another way to evaluate the quality of an assembly is to compare it to a genome of a closely related species. MUMmer is a software which can be used to align large sequences such as genomes. The alignment can then be visualized to inspect if the assembly seems reasonable. We have access to the reference genome assembled in the article which means that we can use MUMmer and MUMmerplot. In this anlysis we will use nucmer to align the draft sequence to our reference genome. 
 
 * http://mummer.sourceforge.net/manual/#1vs1nucmer 
 * http://mummer.sourceforge.net/manual/AlignmentTypes.pdf
