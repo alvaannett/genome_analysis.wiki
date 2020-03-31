@@ -1,8 +1,8 @@
 ***
 ### 2020-03-30 
-* Genome assembly with Canu have been submitted to UPPMAX. Bach code that was submitted can be found in *code/WGS/01_assembly.sh*. The six files provided in *DNA_raw_reads* where used as input.  
+* Genome assembly with Canu have been submitted to UPPMAX. Bach code that was submitted can be found in *code/WGS/01_assembly_canu.sh*. The six files provided in *DNA_raw_reads* where used as input.  
 
-* Since time is limited we have been provided with trimmed reads for the full data set. However I will preform quality control and trimming on part of the data to try this part of the analysis. I have chosen to do this on one sample from continuous culture and one sample from bioleaching culture. The sample name and treatment can be seen below. I have run FastQC on these samples (forward and reverse). Code for this can be found in *code/RNA/01_quality_raw_reads.sh*
+* Since time is limited we have been provided with trimmed reads for the full data set. However I will preform quality control and trimming on part of the data to try this part of the analysis. I have chosen to do this on one sample from continuous culture and one sample from bioleaching culture. The sample name and treatment can be seen below. I have run FastQC on these samples (forward and reverse). Code for this can be found in *code/RNA/01_quality_raw_reads_fastqc.sh*
 
 | Sample Name 	| Treatment   	|
 |-------------	|-------------	|
