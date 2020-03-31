@@ -11,9 +11,10 @@ Canu is an assembler specifically developed for long reads from PacBio or Oxford
 
 It is important to assess the quality of the produced *de novo* assembly since assembler software will always produce an output if the input data is in the right format. To assess the quality of an *de novo* assemblies there are different options. 
 
-QUAST is a software which computes a number of metrics (N50, largest contig, number of contigs etc.) and creates plots based on the assembly and the raw reads. This will aid in assessing if the assembled genome looks reasonable compared to the raw reads. QUAST does not require a reference genome which did not exist for *L. ferriphilum* (before the article). However we have access to the assembled genome which means that we can get more information form QUAST. QUAST accepts the assembled genome as compressed FASTA files, PacBio raw reads as compressed FASTQ files and a reference genome as a FASTA file. 
+QUAST is a software which computes a number of metrics (N50, largest contig, number of contigs etc.) and creates plots based on the assembly and the raw reads. This will aid in assessing if the assembled genome looks reasonable compared to the raw reads. QUAST does not require a reference genome which did not exist for *L. ferriphilum* before the article was published. We have access to the assembled genome from the article which means that we can get more information form QUAST. QUAST accepts the assembled genome as compressed FASTA files and a reference genome as a FASTA file. 
 
 * http://quast.sourceforge.net/docs/manual.html
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3624806/
 
 Another way to evaluate the quality of an assembly is to compare it to a genome of a closely related species. MUMmer is a software which can be used to align large sequences such as genomes. The alignment can then be visualized to inspect if the assembly seems reasonable. We have access to the reference genome assembled in the article which means that we can use MUMmer and MUMmerplot. 
 
