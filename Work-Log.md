@@ -1,4 +1,3 @@
-
 ***
 ### 2020-03-30 
 * Genome assembly with Canu have been submitted to UPPMAX. Bach code that was submitted can be found in *code/WGS/01_assembly.sh*. The six files provided in *DNA_raw_reads* where used as input.  
@@ -9,5 +8,8 @@
 |-------------	|-------------	|
 | ERR2036629  	| Continous   	|
 | ERR2117290  	| Bioleaching 	|
-  
+
+* I have tried running things on UPPMAX both in interactive mode and by submitting a job to the queue!
 ***
+### 2020-03-31 
+* The first genome assembly is done. I will spend some time today understanding the output from both Canu and FastQC which I ran yesterday for two of the samples.  
